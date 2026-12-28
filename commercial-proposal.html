@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Коммерческое предложение — nikel digital studio × Klimona Development · V2</title>
+<title>Коммерческое предложение - nikel digital studio × Klimona Development</title>
 <style>
 @font-face{
   font-family:'Host Grotesk';
@@ -109,7 +109,7 @@ img,svg{ display:block; max-width:100%; }
 .intro p{ font-size:16.5px; font-weight:400; line-height:1.7; color:var(--ink); max-width:62ch; margin-bottom:18px; letter-spacing:-0.1px; }
 .intro p:last-of-type{ margin-bottom:0; }
 .intro .salut{ font-weight:600; font-variation-settings:'wght' 600; font-size:19px; letter-spacing:-0.02em; margin-bottom:22px; }
-.approach-list{ list-style:none; margin-top:40px; margin-bottom:40px; display:flex; flex-direction:column; }
+.approach-list{ list-style:none; margin-top:40px; margin-bottom:40px; max-width:880px; display:flex; flex-direction:column; }
 .approach-list li{ display:flex; align-items:baseline; gap:18px; padding:16px 0; border-top:1px solid var(--line); font-size:15px; letter-spacing:-0.1px; }
 .approach-list li:last-child{ border-bottom:1px solid var(--line); }
 .approach-num{ font-weight:600; font-variation-settings:'wght' 600; color:var(--muted); font-size:13px; min-width:22px; }
@@ -138,13 +138,13 @@ img,svg{ display:block; max-width:100%; }
 .section-body p a{ color:var(--ink); border-bottom:1px solid var(--line); text-decoration:none; transition:color .15s,border-color .15s; }
 .section-body p a:hover{ color:var(--muted); border-color:var(--ink); }
 
-.callout{ display:flex; gap:14px; background:var(--paper-raised); border-radius:16px; padding:20px 22px; margin-top:26px; margin-bottom:26px; max-width:64ch; }
+.callout{ display:flex; gap:14px; background:var(--paper-raised); border-radius:16px; padding:20px 22px; margin-top:26px; margin-bottom:26px; max-width:880px; }
 .callout .dot{ width:22px; height:22px; min-width:22px; border-radius:50%; background:var(--muted); display:flex; align-items:center; justify-content:center; margin-top:1px; }
 .callout .dot svg{ width:11px; height:11px; stroke:var(--paper); stroke-width:2.4; fill:none; }
 .callout p{ font-size:14px; line-height:1.7; color:var(--ink); letter-spacing:-0.1px; }
 
 /* ── TABLES ── */
-.tbl-wrap{ overflow-x:auto; margin-top:6px; margin-bottom:28px; max-width:800px; }
+.tbl-wrap{ overflow-x:auto; margin-top:6px; margin-bottom:28px; max-width:880px; }
 table.pricing{ width:100%; border-collapse:collapse; font-size:14.5px; min-width:480px; letter-spacing:-0.1px; }
 table.pricing thead th{ text-align:left; font-size:10.5px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); border-bottom:1.5px solid var(--line); padding:11px 4px; }
 table.pricing tbody td{ padding:16px 4px; border-bottom:1px solid var(--line); vertical-align:top; }
@@ -165,17 +165,46 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
   table.pricing td.comment{ font-size:13px; margin-top:2px; }
 }
 
-.includes{ margin-top:24px; margin-bottom:24px; }
+.includes{ margin-top:24px; margin-bottom:24px; max-width:880px; }
 .includes-label{ font-size:11px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:12px; }
 .includes ul{ list-style:none; display:flex; flex-direction:column; gap:9px; }
 .includes li{ font-size:14px; color:var(--ink); padding-left:20px; position:relative; line-height:1.6; letter-spacing:-0.1px; }
-.includes li a{ color:var(--ink); border-bottom:1px solid var(--line); text-decoration:none; transition:color .15s,border-color .15s; }
-.includes li a:hover{ color:var(--muted); border-color:var(--ink); }
 .includes li::before{ content:''; position:absolute; left:0; top:8px; width:8px; height:8px; border-radius:50%; background:var(--muted); }
 
-.pkg-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:28px; margin-bottom:28px; max-width:760px; }
-.pkg-grid-single{ grid-template-columns:1fr; max-width:372px; }
+.pkg-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:28px; margin-bottom:28px; max-width:880px; }
+.pkg-grid-single{ grid-template-columns:1fr; max-width:420px; }
 .pkg-card{ background:var(--paper-raised); border-radius:16px; padding:26px; }
+.pkg-meta{ display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:-0.05px; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:7px 14px; margin:2px 0 16px; }
+.pkg-meta svg{ width:13px; height:13px; stroke:var(--muted); stroke-width:2; fill:none; }
+
+/* ── TAB SWITCH ── */
+.tab-switch{ display:inline-flex; gap:2px; background:var(--paper-raised); border-radius:999px; padding:4px; margin-bottom:32px; }
+.tab-switch button{ font-family:var(--font); border:none; background:transparent; color:var(--muted); font-size:14px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:-0.1px; padding:11px 22px; border-radius:999px; cursor:pointer; transition:background .15s,color .15s; }
+.tab-switch button.active{ background:var(--ink); color:#fff; }
+[data-tab-panel]{ display:none; }
+[data-tab-panel].active{ display:block; }
+@media (max-width:720px){ .tab-switch{ width:100%; } .tab-switch button{ flex:1; padding:11px 10px; } }
+
+/* ── COMPARISON TABLE (visible grid) ── */
+.compare-table{ width:100%; border-collapse:collapse; font-size:14px; min-width:560px; letter-spacing:-0.1px; border:1px solid var(--line); }
+.compare-table th, .compare-table td{ border:1px solid var(--line); padding:14px 18px; text-align:left; vertical-align:top; }
+.compare-table thead th{ background:var(--paper-raised); font-size:10.5px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); }
+.compare-table thead th:first-child{ color:var(--ink); }
+.compare-table tbody td{ color:var(--ink); line-height:1.55; }
+.compare-table tbody td:first-child{ font-weight:600; font-variation-settings:'wght' 600; background:var(--paper-raised); white-space:nowrap; }
+
+/* ── STAT GRID ── */
+.stat-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:28px; margin-bottom:28px; max-width:880px; }
+.stat-card{ background:var(--paper-raised); border-radius:16px; padding:22px 20px; }
+.stat-num{ font-size:30px; font-weight:700; font-variation-settings:'wght' 700; letter-spacing:-0.02em; color:var(--ink); font-variant-numeric:tabular-nums; line-height:1.1; margin-bottom:8px; }
+.stat-label{ font-size:13px; color:var(--muted); line-height:1.5; }
+
+/* ── CASE GRID ── */
+.case-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:24px; margin-bottom:24px; max-width:880px; }
+.case-card{ background:var(--paper-raised); border-radius:16px; padding:26px; display:flex; flex-direction:column; }
+.case-card h4{ font-size:15px; font-weight:600; font-variation-settings:'wght' 600; margin-bottom:8px; letter-spacing:-0.1px; }
+.case-card p{ font-size:13px; color:var(--muted); line-height:1.65; margin-bottom:18px; flex:1; }
+.case-card .btn{ align-self:flex-start; }
 .pkg-card h4{ font-size:14px; font-weight:600; font-variation-settings:'wght' 600; margin-bottom:4px; letter-spacing:-0.1px; }
 .pkg-price{ font-size:28px; font-weight:600; font-variation-settings:'wght' 600; margin:8px 0 12px; letter-spacing:-0.03em; font-variant-numeric:tabular-nums; }
 .pkg-card p{ font-size:13px; color:var(--muted); line-height:1.65; letter-spacing:-0.1px; }
@@ -187,7 +216,7 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
 .cost-total-value small{ font-size:14px; font-weight:400; color:rgba(244,244,240,0.6); margin-left:8px; letter-spacing:-0.1px; }
 
 /* ── TERMS ── */
-.terms-grid{ display:grid; grid-template-columns:1fr 1fr; gap:36px 48px; margin-top:8px; margin-bottom:8px; }
+.terms-grid{ display:grid; grid-template-columns:1fr 1fr; gap:36px 48px; margin-top:8px; margin-bottom:8px; max-width:880px; }
 .terms-block h4{ font-size:11px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:14px; }
 .terms-block ul{ list-style:none; display:flex; flex-direction:column; gap:9px; }
 .terms-block li{ font-size:14px; color:var(--ink); line-height:1.65; padding-left:16px; position:relative; letter-spacing:-0.1px; }
@@ -211,40 +240,41 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
   .parties{ grid-template-columns:1fr; }
   .pkg-grid{ grid-template-columns:1fr; }
   .terms-grid{ grid-template-columns:1fr; }
+  .stat-grid{ grid-template-columns:1fr 1fr; }
+  .case-grid{ grid-template-columns:1fr; }
   .cover{ padding:64px var(--gutter) 48px; }
   .cover-top{ margin-bottom:64px; }
 }
 @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
+
+/* Klimona */
+.toc a{ display:flex; align-items:baseline; gap:18px; width:100%; transition:color .15s, padding .15s; }
+.toc a:hover{ color:var(--muted); padding-left:6px; }
+.section, .intro{ scroll-margin-top:var(--topbar-h); }
+.status{ display:inline-flex; margin-bottom:20px; }
+.status.current{ background:var(--paper-raised); }
+.sub{ font-size:19px; font-weight:600; font-variation-settings:'wght' 600; letter-spacing:-0.02em; margin:38px 0 6px; }
+.scope{ margin-bottom:0; }
+.pkg-card .includes{ margin:12px 0 0; }
+.pkg-card a.btn{ margin-top:18px; background:var(--paper); }
+.pkg-card a.btn:hover{ background:#e9e8e5; }
+table.pricing td.fmt{ padding-right:20px; }
 </style>
 </head>
 <body>
 
 <div class="topbar">
   <div class="topbar-inner">
-    <div class="topbar-word">
-      <svg class="mark" viewBox="0 0 773 291"><path d="M0 286.23V121.648V89.0492H43.7295V120.455C50.3552 109.324 59.3661 100.578 70.7623 94.2172C82.1585 87.5915 95.1448 84.2787 109.721 84.2787C133.839 84.2787 152.656 91.832 166.172 106.939C179.689 121.78 186.447 143.91 186.447 173.328V286.23H142.717V177.701C142.717 159.149 138.874 145.235 131.189 135.959C123.768 126.418 112.372 121.648 97 121.648C81.6284 121.648 68.9071 127.081 58.8361 137.947C48.765 148.813 43.7295 164.317 43.7295 184.459V286.23H0Z"/><path d="M226.732 286.23V157.426V130V128.5V89.0492H270.461V128.5V157.426V159V286.23H226.732ZM226.732 89.0492V41.7418H273.244V42.5369C273.244 68.2249 252.42 89.0492 226.732 89.0492Z"/><path d="M349.935 225.008L332.841 194.398L433.419 89.0492H485.497L349.935 225.008ZM309.784 286.23V0H353.513V286.23H309.784ZM443.755 286.23L365.042 184.459L392.075 157.426L497.821 286.23H443.755Z"/><path d="M598.057 291C578.445 291 561.086 286.76 545.979 278.279C531.138 269.533 519.344 257.474 510.598 242.102C502.117 226.731 497.877 208.842 497.877 188.434C497.877 168.027 502.117 150.005 510.598 134.369C519.079 118.467 530.872 106.143 545.979 97.3975C561.086 88.6516 578.577 84.2787 598.454 84.2787C617.801 84.2787 634.631 88.5191 648.942 97C663.519 105.481 674.782 116.877 682.733 131.189C690.684 145.5 694.659 161.534 694.659 179.291C694.659 181.941 694.659 184.857 694.659 188.037C694.659 190.952 694.394 194.265 693.864 197.975H530.077V168.557H650.93C650.135 153.716 644.702 141.922 634.631 133.176C624.825 124.43 612.766 120.057 598.454 120.057C588.118 120.057 578.577 122.443 569.831 127.213C561.086 131.719 554.062 138.477 548.762 147.488C543.461 156.234 540.811 167.497 540.811 181.279V192.41C540.811 205.661 543.461 217.057 548.762 226.598C554.062 235.874 560.953 242.898 569.434 247.668C578.18 252.439 587.721 254.824 598.057 254.824C609.718 254.824 619.524 252.173 627.475 246.873C635.426 241.572 641.256 234.417 644.967 225.406H689.094C685.648 237.862 679.685 249.126 671.204 259.197C662.989 269.003 652.653 276.821 640.196 282.652C628.005 288.217 613.959 291 598.057 291Z"/><path d="M728.705 286.23V0H772.435V286.23H728.705Z"/></svg>
-      <span>/</span>Klimona Development
-    </div>
+    <div class="topbar-word"><svg class="mark" viewBox="0 0 773 291"><path d="M0 286.23V121.648V89.0492H43.7295V120.455C50.3552 109.324 59.3661 100.578 70.7623 94.2172C82.1585 87.5915 95.1448 84.2787 109.721 84.2787C133.839 84.2787 152.656 91.832 166.172 106.939C179.689 121.78 186.447 143.91 186.447 173.328V286.23H142.717V177.701C142.717 159.149 138.874 145.235 131.189 135.959C123.768 126.418 112.372 121.648 97 121.648C81.6284 121.648 68.9071 127.081 58.8361 137.947C48.765 148.813 43.7295 164.317 43.7295 184.459V286.23H0Z"/><path d="M226.732 286.23V157.426V130V128.5V89.0492H270.461V128.5V157.426V159V286.23H226.732ZM226.732 89.0492V41.7418H273.244V42.5369C273.244 68.2249 252.42 89.0492 226.732 89.0492Z"/><path d="M349.935 225.008L332.841 194.398L433.419 89.0492H485.497L349.935 225.008ZM309.784 286.23V0H353.513V286.23H309.784ZM443.755 286.23L365.042 184.459L392.075 157.426L497.821 286.23H443.755Z"/><path d="M598.057 291C578.445 291 561.086 286.76 545.979 278.279C531.138 269.533 519.344 257.474 510.598 242.102C502.117 226.731 497.877 208.842 497.877 188.434C497.877 168.027 502.117 150.005 510.598 134.369C519.079 118.467 530.872 106.143 545.979 97.3975C561.086 88.6516 578.577 84.2787 598.454 84.2787C617.801 84.2787 634.631 88.5191 648.942 97C663.519 105.481 674.782 116.877 682.733 131.189C690.684 145.5 694.659 161.534 694.659 179.291C694.659 181.941 694.659 184.857 694.659 188.037C694.659 190.952 694.394 194.265 693.864 197.975H530.077V168.557H650.93C650.135 153.716 644.702 141.922 634.631 133.176C624.825 124.43 612.766 120.057 598.454 120.057C588.118 120.057 578.577 122.443 569.831 127.213C561.086 131.719 554.062 138.477 548.762 147.488C543.461 156.234 540.811 167.497 540.811 181.279V192.41C540.811 205.661 543.461 217.057 548.762 226.598C554.062 235.874 560.953 242.898 569.434 247.668C578.18 252.439 587.721 254.824 598.057 254.824C609.718 254.824 619.524 252.173 627.475 246.873C635.426 241.572 641.256 234.417 644.967 225.406H689.094C685.648 237.862 679.685 249.126 671.204 259.197C662.989 269.003 652.653 276.821 640.196 282.652C628.005 288.217 613.959 291 598.057 291Z"/><path d="M728.705 286.23V0H772.435V286.23H728.705Z"/></svg><span>/</span>Klimona Development</div>
     <div class="topbar-actions">
-      <a href="https://nikelstudio.com/" target="_blank" class="btn secondary no-arrow">
-        Перейти на сайт
-      </a>
-      <a href="https://wa.me/380933624193" target="_blank" class="btn">
-        Начать сотрудничество
-        <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
-      </a>
+      <a href="https://nikelstudio.com/" target="_blank" rel="noopener" class="btn secondary no-arrow">Перейти на сайт</a>
+      <a href="https://wa.me/380933624193" target="_blank" rel="noopener" class="btn">Начать сотрудничество<span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></a>
     </div>
   </div>
 </div>
-
 <div class="bottom-cta-bar">
-  <a href="https://nikelstudio.com/" target="_blank" class="btn secondary no-arrow">
-    Перейти на сайт
-  </a>
-  <a href="https://wa.me/380933624193" target="_blank" class="btn">
-    Начать сотрудничество
-    <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
-  </a>
+  <a href="https://nikelstudio.com/" target="_blank" rel="noopener" class="btn secondary no-arrow">Наш сайт</a>
+  <a href="https://wa.me/380933624193" target="_blank" rel="noopener" class="btn">Начать сотрудничество<span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></a>
 </div>
 
 <section class="cover">
@@ -253,14 +283,13 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
   <div class="cover-inner">
     <div class="cover-top">
       <div class="cover-word">nìkel digital studio</div>
-      <span class="tag-pill">Коммерческое предложение · V2</span>
+      <span class="tag-pill">Коммерческое предложение</span>
     </div>
-    <h1>Маркетинг и продвижение<br>в социальных сетях</h1>
-    <p class="cover-sub">Комплексное SMM-сопровождение и маркетинг для Klimona Development — девелопера жилой и коммерческой недвижимости в Лимассоле.</p>
+    <h1>Весь маркетинг<br>Klimona</h1>
+    <p class="cover-sub">Расширение нашего сотрудничества: к тому, что мы ведём с сентября, добавляется комплексный маркетинг.</p>
     <div class="cover-meta">
       <div class="cm-item"><span class="cm-label">Для</span><span class="cm-value">Klimona Development</span></div>
       <div class="cm-item"><span class="cm-label">Дата</span><span class="cm-value">28 декабря 2026</span></div>
-        <div class="cm-item"><span class="cm-label">Версия</span><span class="cm-value">V2</span></div>
       <div class="cm-item"><span class="cm-label">Подготовила</span><span class="cm-value">Elizaveta Nikolaenko</span></div>
       <div class="cm-item"><span class="cm-label">Студия</span><span class="cm-value">nikel digital studio</span></div>
     </div>
@@ -268,284 +297,160 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
 </section>
 
 <div class="wrap">
-
   <section class="intro">
     <p class="salut">Добрый день!</p>
-    <p>Klimona Development строит современные жилые и коммерческие проекты в Лимассоле. Ниже — предложение по усилению присутствия бренда в социальных сетях и созданию контента, который помогает продавать недвижимость.</p>
-    <p>Это предложение собирается поэтапно и пока охватывает ведение Telegram, Instagram, Facebook и комплексный маркетинг. Остальные направления (контент-продакшн, съёмки, доп. материалы) будут добавлены отдельным блоком по мере согласования объёма и цен.</p>
-    <ul class="approach-list">
-      <li><span class="approach-num">01</span><span class="t">Ведение Telegram-канала</span></li>
-      <li><span class="approach-num">02</span><span class="t">Ведение Instagram и Facebook</span></li>
-      <li><span class="approach-num">03</span><span class="t">Комплексный маркетинг</span></li>
-    </ul>
+    <p>Мы работаем вместе с сентября. За это время выстроили соцсети, рекламу, инфлюенс-маркетинг и съёмки и запустили новый сайт.</p>
+    <p>Предлагаем следующий шаг с нового года: пакет, в котором весь маркетинг Klimona Development ведёт одна команда по единой стратегии, онлайн и офлайн.</p>
+    <ul class="approach-list toc"><li><a href="#results"><span class="approach-num">01</span><span class="t">Что сделано с сентября и результаты</span></a></li><li><a href="#approach"><span class="approach-num">02</span><span class="t">Что остаётся и что добавляется</span></a></li><li><a href="#smm"><span class="approach-num">03</span><span class="t">Instagram и Facebook</span></a></li><li><a href="#telegram"><span class="approach-num">04</span><span class="t">Telegram</span></a></li><li><a href="#target"><span class="approach-num">05</span><span class="t">Таргетированная реклама</span></a></li><li><a href="#influence"><span class="approach-num">06</span><span class="t">Инфлюенс-маркетинг и посевы в Telegram</span></a></li><li><a href="#production"><span class="approach-num">07</span><span class="t">Съёмки и монтаж</span></a></li><li><a href="#complex"><span class="approach-num">08</span><span class="t">Комплексный маркетинг - новая услуга</span></a></li><li><a href="#price"><span class="approach-num">09</span><span class="t">Стоимость пакета</span></a></li><li><a href="#next"><span class="approach-num">10</span><span class="t">Следующие шаги</span></a></li><li><a href="#traffic"><span class="approach-num">11</span><span class="t">Трафик на сайт: Google Ads и поиск - отдельно</span></a></li><li><a href="#extra"><span class="approach-num">12</span><span class="t">Дополнительные съёмки</span></a></li><li><a href="#terms"><span class="approach-num">§</span><span class="t">Условия</span></a></li></ul>
     <div class="parties">
       <div class="party">
         <div class="party-label">Исполнитель</div>
         <div class="party-name">nikel digital studio</div>
         <p>Elizaveta Nikolaenko<br>
         <a href="mailto:nikolaenkoelizaveta@gmail.com">nikolaenkoelizaveta@gmail.com</a><br>
-        <a href="https://t.me/nnikollaenko" target="_blank">Telegram · @nnikollaenko</a><br>
-        <a href="https://wa.me/380933624193" target="_blank">WhatsApp · +380 93 362 4193</a><br>
-        <a href="https://www.instagram.com/nnikollaenko" target="_blank">Instagram · @nnikollaenko</a></p>
+        <a href="https://t.me/nnikollaenko" target="_blank" rel="noopener">Telegram · @nnikollaenko</a><br>
+        <a href="https://wa.me/380933624193" target="_blank" rel="noopener">WhatsApp · +380 93 362 41 93</a><br>
+        <a href="https://www.instagram.com/nnikollaenko" target="_blank" rel="noopener">Instagram · @nnikollaenko</a></p>
       </div>
       <div class="party">
         <div class="party-label">Заказчик</div>
         <div class="party-name">Klimona Development</div>
-        <p>Девелопер жилой и коммерческой недвижимости<br>Лимассол, Кипр</p>
+        <p>Девелопер жилой и коммерческой недвижимости<br>Лимасол, Кипр<br><a href="https://klimona.life" target="_blank" rel="noopener">klimona.life</a></p>
       </div>
     </div>
   </section>
 
-  <section class="section" id="s01">
+  <section class="section" id="results">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">01</span><span class="slash">/</span><span class="eyebrow">Контекст</span></div>
-      <h2 class="section-title">Текущая ситуация</h2>
+      <div class="section-num-row"><span class="n">01</span><span class="slash">/</span><span class="eyebrow">Итоги</span></div>
+      <h2 class="section-title">Что сделано с сентября</h2>
     </div>
     <div class="section-body">
-      <p>Klimona Development развивает несколько проектов жилой и коммерческой недвижимости в Лимассоле и хочет усилить присутствие бренда в социальных сетях — так, чтобы внимание аудитории системно превращалось в интерес к проектам и продажи.</p>
-      <p>Сейчас нужна единая система: понятный контент-план, продающие форматы под разные сегменты аудитории (ход строительства, рынок недвижимости, инвестиции, жизнь на Кипре), и налаженный процесс постановки задач дизайнеру, фотографу и видеографу — вместо разрозненных, ситуативных решений.</p>
-      <p>Мы предлагаем системно вести Telegram-канал как первый канал коммуникации с аудиторией, параллельно расширяя присутствие на Instagram и Facebook, и усиливать бренд комплексным маркетингом — PR, инфлюенс-маркетингом и работой со СМИ.</p>
+      <p>Начали с пробного месяца в сентябре, с конца октября работаем на постоянной основе.</p><div class="includes"><div class="includes-label">Что сделано</div><ul><li>Ведём Instagram, Facebook и Telegram</li><li>Ведём таргетированную рекламу</li><li>Занимаемся инфлюенс-маркетингом и посевами в Telegram-каналах</li><li>Организуем съёмки и монтируем видео</li><li>Запустили новый сайт klimona.life и лендинги под посевы</li></ul></div><h3 class="sub">Instagram: 26 ноября - 26 декабря</h3><div class="stat-grid"><div class="stat-card"><div class="stat-num">+249</div><div class="stat-label">подписчиков за месяц против +176 месяцем ранее</div></div><div class="stat-card"><div class="stat-num">419 тыс.</div><div class="stat-label">просмотров против 316 тыс. месяцем ранее</div></div></div><h3 class="sub">Таргет: 5-18 октября</h3><div class="stat-grid"><div class="stat-card"><div class="stat-num">127</div><div class="stat-label">лидов за две недели</div></div><div class="stat-card"><div class="stat-num">€13,7</div><div class="stat-label">цена лида: снизилась с €39</div></div></div><h3 class="sub">Сайт и продажи</h3><div class="stat-grid"><div class="stat-card"><div class="stat-num">5,9%</div><div class="stat-label">конверсия сайта klimona.life</div></div><div class="stat-card"><div class="stat-num">2</div><div class="stat-label">пентхауса проданы</div></div></div><p>Сайт запущен, лендинги работают. Покупатель второго пентхауса ссылался на нашу рекламу и публикации.</p>
     </div>
   </section>
 
-  <section class="section" id="s02">
+  <section class="section" id="approach">
     <div class="section-head">
       <div class="section-num-row"><span class="n">02</span><span class="slash">/</span><span class="eyebrow">Подход</span></div>
-      <h2 class="section-title">Рекомендуемый подход</h2>
+      <h2 class="section-title">Что остаётся и что добавляется</h2>
     </div>
     <div class="section-body">
-      <p>Мы предлагаем системное ведение социальных сетей, начиная с Telegram-канала как приоритетного, и параллельно — комплексный маркетинг: PR, инфлюенс-маркетинг, коллаборации и работу со СМИ, которая усиливает бренд за пределами социальных сетей.</p>
-      <p>Так у команды с первого месяца есть регулярная коммуникация с аудиторией и системное продвижение бренда — без разрозненных, ситуативных решений.</p>
-      <div class="callout">
-        <span class="dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
-        <p>Это предложение собирается поэтапно. Ниже — ведение Telegram, Instagram, Facebook и комплексный маркетинг. Контент-продакшн, съёмки и дополнительные материалы будут добавлены отдельным блоком после согласования объёма и цен.</p>
-      </div>
+      <p>Действующие услуги сохраняются в прежнем объёме. К ним добавляется новая - комплексный маркетинг. Он отвечает за то, куда соцсети и реклама не дотягиваются: СМИ, партнёрства, мероприятия и офлайн.</p><div class="pkg-grid"><div class="pkg-card"><h4>Остаётся</h4><div class="includes"><div class="includes-label">Ведём сейчас</div><ul><li>Instagram и Facebook</li><li>Telegram</li><li>Таргетированная реклама</li><li>Инфлюенс-маркетинг и посевы в Telegram</li><li>Съёмки и монтаж</li></ul></div></div><div class="pkg-card"><h4>Добавляется</h4><div class="includes"><div class="includes-label">Новое: комплексный маркетинг</div><ul><li>PR и работа со СМИ</li><li>Партнёрский маркетинг и коллаборации</li><li>Мероприятия и офлайн</li><li>Презентации</li><li>Еженедельная встреча и отчётность</li></ul></div></div></div>
     </div>
   </section>
 
-  <section class="section" id="s04">
+  <section class="section" id="smm">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">03</span><span class="slash">/</span><span class="eyebrow">SMM</span></div>
-      <h2 class="section-title">Ведение Telegram-канала</h2>
+      <div class="section-num-row"><span class="n">03</span><span class="slash">/</span><span class="eyebrow">Соцсети</span></div>
+      <h2 class="section-title">Instagram и Facebook</h2>
     </div>
     <div class="section-body">
-      <p>5–7 постов в неделю — копирайтинг, дизайн и адаптация визуалов, контент-план, публикация и оформление, модерация и операционная работа с каналом, базовая аналитика.</p>
-
-      <div class="includes">
-        <div class="includes-label">Каналы, которые мы ведём сейчас</div>
-        <ul>
-          <li><strong>Oxford Comma Advisory</strong> — образовательный консалтинг для студентов. <a href="https://t.me/oxford_comma_advisory" target="_blank">t.me/oxford_comma_advisory</a></li>
-          <li><strong>QL | образование за рубежом</strong> — обучение и релокация во Францию, 4000+ студентов. <a href="https://t.me/quartierlatinru" target="_blank">t.me/quartierlatinru</a></li>
-          <li><strong>CHANG FAMILY</strong> — тайский ресторан в Петербурге и Москве, бронирование и доставка. <a href="https://t.me/changcafe" target="_blank">t.me/changcafe</a></li>
-          <li><strong>AX CAPITAL — Недвижимость | Дубай</strong> — новости, аналитика рынка и листинги объектов. <a href="https://t.me/axcapital_cis" target="_blank">t.me/axcapital_cis</a></li>
-        </ul>
-      </div>
+      <span class="tag-pill status current">Ведём сейчас - остаётся</span><p>Одна услуга на две площадки: публикации выходят в Instagram и Facebook, аналитика считается по обеим вместе.</p><div class="tbl-wrap"><table class="pricing"><thead><tr><th>Что</th><th>Объём</th></tr></thead><tbody><tr><td class="fmt">Съёмка</td><td class="comment">1 в месяц, 3 часа</td></tr><tr><td class="fmt">Reels</td><td class="comment">до 12 в месяц</td></tr><tr><td class="fmt">Карусели</td><td class="comment">4-6 в месяц</td></tr><tr><td class="fmt">Stories</td><td class="comment">2 раза в неделю</td></tr><tr><td class="fmt">Контент-план</td><td class="comment">еженедельно</td></tr></tbody></table></div><div class="includes"><div class="includes-label">Что входит</div><ul><li>Стратегическая работа: анализ целевой аудитории и конкурентов, контент-стратегия и визуальная стратегия</li><li>Контент-план с согласованием до публикации</li><li>Технические задания на съёмку: что снять, с какого ракурса, что сказать в кадре</li><li>Монтаж Reels из съёмки и ваших материалов</li><li>Дизайн каруселей и публикаций, обложки, единый стиль ленты</li><li>Оформление хайлайтов и Stories</li><li>Тексты к публикациям</li><li>Публикация по согласованному плану</li><li>Ежемесячная аналитика: что сработало и что корректируем</li></ul></div>
     </div>
   </section>
 
-  <section class="section" id="s05">
+  <section class="section" id="telegram">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">04</span><span class="slash">/</span><span class="eyebrow">SMM</span></div>
-      <h2 class="section-title">Ведение Instagram и Facebook</h2>
+      <div class="section-num-row"><span class="n">04</span><span class="slash">/</span><span class="eyebrow">Соцсети</span></div>
+      <h2 class="section-title">Telegram</h2>
     </div>
     <div class="section-body">
-      <p>Единая услуга на два канала — публикации, Reels и Stories кросс-постятся между Instagram и Facebook, аналитика считается по обеим площадкам вместе.</p>
-
-      <div class="includes">
-        <div class="includes-label">Что входит</div>
-        <ul>
-          <li><strong>1 съёмка в месяц</strong> — на её основе делаем 4–6 «живых» трендовых Reels: обзоры проектов, разговорные форматы, вопрос-ответ и похожие рубрики с участием людей.</li>
-          <li><strong>До 12 Reels в месяц</strong> — остальные ролики добираем монтажом из готовых материалов клиента; если материалов нет, помогаем их создать.</li>
-          <li><strong>4–6 публикаций-каруселей</strong> — из готовых материалов клиента или с нашей помощью в их подготовке.</li>
-          <li><strong>Stories 2 раза в неделю</strong> — количество и формат (статика или видео) зависят от темы конкретного выпуска.</li>
-          <li><strong>Контент-план</strong> — еженедельно, в рамках рубрик, продуманных на месяц вперёд.</li>
-          <li><strong>Контент-стратегия</strong> — разово, если у бизнеса не было соцсетей, стратегии, или она неактуальна: анализ конкурентов, ЦА, ключевые смыслы, рубрикатор, tone of voice, ценности.</li>
-          <li><strong>Дизайн и копирайтинг</strong> для каруселей и публикаций.</li>
-          <li><strong>Хайлайты</strong> — оформление разово.</li>
-          <li><strong>Система Stories</strong> — разово формируется визуальный референс, дальше Stories выходят по нему регулярно, варьируясь по контенту.</li>
-          <li><strong>Ежемесячная аналитика</strong> — стратегическая сессия по итогам месяца: какие показатели удалось достичь, оптимизация по результатам.</li>
-        </ul>
-      </div>
-
-      <div class="includes">
-        <div class="includes-label">Instagram, которые мы ведём сейчас</div>
-        <ul>
-          <li><a href="https://www.instagram.com/costasanur" target="_blank">@costasanur</a></li>
-          <li><a href="https://www.instagram.com/sftsecurity" target="_blank">@sftsecurity</a></li>
-          <li><a href="https://www.instagram.com/santagloria.spb" target="_blank">@santagloria.spb</a></li>
-        </ul>
-      </div>
+      <span class="tag-pill status current">Ведём сейчас - остаётся</span><p>Канал - самостоятельное направление коммуникации со своим контент-планом, а не копия Instagram. Тон экспертный.</p><div class="tbl-wrap"><table class="pricing"><thead><tr><th>Что</th><th>Объём</th></tr></thead><tbody><tr><td class="fmt">Публикации</td><td class="comment">5-7 постов в неделю</td></tr></tbody></table></div><div class="includes"><div class="includes-label">Что входит</div><ul><li>Контент-план канала</li><li>Копирайтинг всех публикаций</li><li>Дизайн постов</li><li>Подготовка фото- и видеоконтента для канала</li><li>Публикация и оформление</li><li>Модерация и операционная работа с каналом</li><li>Аналитика и ежемесячный отчёт</li></ul></div>
     </div>
   </section>
 
-  <section class="section" id="s07">
+  <section class="section" id="target">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">05</span><span class="slash">/</span><span class="eyebrow">Маркетинг</span></div>
+      <div class="section-num-row"><span class="n">05</span><span class="slash">/</span><span class="eyebrow">Реклама</span></div>
+      <h2 class="section-title">Таргетированная реклама</h2>
+    </div>
+    <div class="section-body">
+      <span class="tag-pill status current">Ведём сейчас - остаётся</span><p>Instagram, Facebook и Telegram. Работаем в ваших рекламных кабинетах: доступы, кампании и статистика остаются у вас.</p><div class="includes"><div class="includes-label">Что входит</div><ul><li>Стратегия: анализ ниши, целевой аудитории и конкурентов</li><li>Настройка, тестирование, запуск и постоянная оптимизация кампаний</li><li>Технические задания на рекламные креативы под каждую кампанию</li><li>Статичные и анимированные креативы</li><li>Монтаж видеокреативов из отснятых материалов</li><li>Квизы и лендинги под кампании</li><li>Настройка пикселя, событий на сайте и Lead-форм</li><li>Анализ результатов: еженедельные итоги и подробный отчёт в конце месяца</li></ul></div><p class="muted">Рекламный бюджет оплачивается отдельно, напрямую в рекламный кабинет.</p>
+    </div>
+  </section>
+
+  <section class="section" id="influence">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">06</span><span class="slash">/</span><span class="eyebrow">Партнёрские каналы</span></div>
+      <h2 class="section-title">Инфлюенс-маркетинг и посевы в Telegram</h2>
+    </div>
+    <div class="section-body">
+      <span class="tag-pill status current">Ведём сейчас - остаётся</span><p>Размещения у блогеров и в Telegram-каналах, чья аудитория доверяет их рекомендациям.</p><div class="includes"><div class="includes-label">Блогеры</div><ul><li>Стратегия инфлюенс-продвижения</li><li>Поиск и подбор блогеров и площадок, анализ аудитории, статистики и стоимости размещений</li><li>Медиаплан с прогнозом охватов, согласованный до старта</li><li>Переговоры и согласование условий</li><li>Рекламные подачи и технические задания</li><li>Организация публикаций и проверка, что интеграция действительно вышла</li><li>Ежемесячный отчёт по результатам коллабораций</li></ul></div><div class="includes"><div class="includes-label">Посевы в Telegram</div><ul><li>Подбор Telegram-каналов и связь с ними</li><li>Посты и креативы под разные сегменты целевой аудитории</li><li>Контроль выхода постов</li><li>Ежемесячный отчёт: сколько постов вышло в каждом канале и какой результат они дали</li></ul></div><p class="muted">Гонорары блогерам и размещения в каналах оплачиваются отдельно. Охваты в медиаплане - это прогноз, а не гарантия.</p>
+    </div>
+  </section>
+
+  <section class="section" id="production">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">07</span><span class="slash">/</span><span class="eyebrow">Продакшн</span></div>
+      <h2 class="section-title">Съёмки и монтаж</h2>
+    </div>
+    <div class="section-body">
+      <span class="tag-pill status current">Ведём сейчас - остаётся</span><p>Съёмка даёт материал для Reels, Stories, Telegram и рекламы.</p><div class="tbl-wrap"><table class="pricing"><thead><tr><th>Что</th><th>Объём</th></tr></thead><tbody><tr><td class="fmt">Съёмка</td><td class="comment">1 в месяц, 3 часа</td></tr></tbody></table></div><div class="includes"><div class="includes-label">Что входит</div><ul><li>Техническое задание перед съёмкой и согласование его с вами</li><li>Подбор локаций совместно с вами</li><li>Организация съёмки</li><li>Монтаж видео и передача готовых материалов</li><li>Использование и ваших готовых материалов</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="complex">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">08</span><span class="slash">/</span><span class="eyebrow">Новая услуга</span></div>
       <h2 class="section-title">Комплексный маркетинг</h2>
     </div>
     <div class="section-body">
-      <p>Полноценный отдел маркетинга на аутсорсе — команда специалистов, которая ведёт комплексное продвижение компании онлайн и офлайн, отдельно от ведения социальных сетей.</p>
-
-      <div class="includes">
-        <div class="includes-label">Что вы получаете</div>
-        <ul>
-          <li>Полноценный отдел маркетинга на аутсорсе — команда специалистов, которая ведёт ваш проект</li>
-          <li>Комплексное продвижение — онлайн и офлайн</li>
-          <li>Рост узнаваемости бренда и доверия к компании</li>
-          <li>Поток клиентов и увеличение продаж</li>
-          <li>Экономию бюджета по сравнению с наймом собственной команды</li>
-          <li>Единую стратегию продвижения, без разрозненных действий и хаоса</li>
-          <li>Постоянную коммуникацию, чёткую и прозрачную отчётность</li>
-        </ul>
-      </div>
-
-      <div class="includes">
-        <div class="includes-label">В услугу входит</div>
-        <ul>
-          <li>Анализ бизнеса, ниши и конкурентов</li>
-          <li><strong>Инфлюенс-маркетинг</strong> — работа с блогерами, пабликами и селебрити: подбираем тех, чья аудитория подходит проектам, готовим ТЗ для каждой интеграции, организуем выход и контролируем качество контента. Сюда входят посевы в Telegram-каналах: связь с тремя каналами, в которых размещается реклама; посты и креативы для них под разные сегменты целевой аудитории, на которую нацелен таргет; контроль выхода постов; ежемесячный отчёт — сколько постов вышло в каждом канале и какой результат они дали</li>
-          <li><strong>PR полного цикла</strong> — ежемесячное ведение маркетингового календаря; создание сильных инфоповодов для освещения в СМИ, у блогеров и для привлечения клиентов; работа с сезонными обновлениями, запусками и спецпроектами</li>
-          <li><strong>Партнёрский маркетинг и коллаборации</strong> — подбор брендов и компаний с близкой нам аудиторией; разработка концепта коллаборации (продукт, событие, спецактивация); переговоры, согласование механики; организация промо- и информационной поддержки</li>
-          <li><strong>Работа со СМИ</strong> — подготовка пресс-релизов, медиакитов, сторителлингов; индивидуальные питчи под форматы изданий; менеджмент и сопровождение всех публикаций</li>
-          <li><strong>Организация мероприятий и спецпроектов</strong> — разработка концепции события, полная организация мероприятия, полное PR-сопровождение до, во время и после события</li>
-          <li>Работа с профильными агрегаторами и платформами (набор зависит от сферы бизнеса)</li>
-          <li><strong>Офлайн-маркетинг</strong> — подготовка и запуск офлайн-активаций (промо, печатная продукция и др.)</li>
-          <li>Разработка креативов и промо-материалов</li>
-          <li>Создание презентаций — до 2 презентаций в месяц, до 10 слайдов каждая</li>
-          <li>Курирование работы таргетолога и контекстолога, оптимизация рекламных кампаний. Таргетолог входит в стоимость пакета; работа контекстолога не входит и оплачивается отдельно — стоимость зависит от количества рекламных кампаний</li>
-          <li>Отслеживание и анализ результатов</li>
-          <li>Еженедельная онлайн-встреча</li>
-          <li>Еженедельная отчётность и корректировка стратегии</li>
-        </ul>
-      </div>
-
+      <span class="tag-pill status">Новое в пакете</span><p>Этой услуги в нашей работе сейчас нет. Это отдел маркетинга на аутсорсе: единая стратегия онлайн и офлайн, рост узнаваемости и доверия к бренду Klimona.</p><p>Начинается с анализа бизнеса, ниши и конкурентов и ежемесячного маркетингового календаря.</p><h3 class="sub">PR и СМИ</h3><div class="includes"><div class="includes-label">Что входит</div><ul><li>PR-стратегия и план на месяц</li><li>Инфоповоды для СМИ и блогеров: запуски, сезонные обновления, спецпроекты, в том числе новый проект в Agios Tychonas</li><li>Список приоритетных СМИ и отношения с редакциями</li><li>Пресс-релизы, медиакиты, истории компании и проектов</li><li>Индивидуальные предложения изданиям под их форматы</li><li>Статьи, интервью и экспертные комментарии представителей компании</li><li>Сопровождение публикаций</li><li>Работа с профильными агрегаторами и площадками недвижимости</li></ul></div><h3 class="sub">Партнёрский маркетинг и коллаборации</h3><p>Поиск компаний с близкой аудиторией, которые могут приводить к вам покупателей: релокационные агентства, юридические и налоговые компании, бизнес-клубы и другие.</p><div class="includes"><div class="includes-label">Что входит</div><ul><li>Стратегия партнёрского продвижения</li><li>Поиск партнёров и формирование базы</li><li>Отдельное предложение о сотрудничестве для каждой категории партнёров</li><li>Презентационные материалы на основе вашей информации</li><li>Персональные рассылки, переговоры и организация встреч с вашими представителями</li><li>Концепция коллаборации: продукт, событие или совместная активация</li><li>Согласование механики, запуск и промо-поддержка</li><li>Сопровождение партнёров и контроль договорённостей</li><li>Аналитика: контакты, переговоры, партнёры и переданные потенциальные клиенты</li></ul></div><h3 class="sub">Мероприятия и офлайн</h3><p>Выход к покупателю за пределами экрана: бизнес-клубы, выставки и конференции, в том числе IT и iGaming, собственные события для клиентов.</p><div class="includes"><div class="includes-label">Что входит</div><ul><li>Подбор мероприятий и площадок, условия участия и спонсорства</li><li>Концепция и организация собственного мероприятия или спецпроекта</li><li>PR-сопровождение до, во время и после события</li><li>Подготовка к майской выставке и её PR-сопровождение</li><li>Наружная реклама: подбор форматов, макеты, организация запуска</li><li>Промо-активации</li><li>Печатная продукция: дизайн и подготовка к производству</li></ul></div><p class="muted">Участие в мероприятиях, стенды, размещения и производство печатной продукции оплачиваются отдельно.</p><h3 class="sub">Презентации и промо-материалы</h3><div class="includes"><div class="includes-label">Что входит</div><ul><li>Презентации для партнёров, клиентов и мероприятий</li><li>Креативы и промо-материалы под PR, партнёрства и события</li></ul></div><h3 class="sub">Еженедельная встреча и отчётность</h3><div class="includes"><div class="includes-label">Что входит</div><ul><li>Еженедельная онлайн-встреча</li><li>Еженедельный отчёт: что сделано, что получили, что дальше</li><li>Корректировка стратегии по результатам</li><li>Единый взгляд на все направления, включая курирование работы таргетолога</li></ul></div>
     </div>
   </section>
 
-  <section class="section" id="s08">
+  <section class="section" id="price">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">06</span><span class="slash">/</span><span class="eyebrow">Инвестиции</span></div>
+      <div class="section-num-row"><span class="n">09</span><span class="slash">/</span><span class="eyebrow">Инвестиции</span></div>
       <h2 class="section-title">Стоимость пакета</h2>
     </div>
     <div class="section-body">
-      <p>Единый пакет комплексного продвижения Klimona Development в социальных сетях и за их пределами:</p>
+      <p>Единый пакет: действующие услуги и новый комплексный маркетинг.</p><div class="tbl-wrap" style="margin-bottom:0"><table class="pricing"><thead><tr><th>В пакете</th><th>Статус</th></tr></thead><tbody><tr><td class="fmt">Instagram и Facebook</td><td class="comment">Ведём сейчас</td></tr><tr><td class="fmt">Telegram</td><td class="comment">Ведём сейчас</td></tr><tr><td class="fmt">Таргетированная реклама</td><td class="comment">Ведём сейчас</td></tr><tr><td class="fmt">Инфлюенс-маркетинг и посевы в Telegram</td><td class="comment">Ведём сейчас</td></tr><tr><td class="fmt">Съёмки и монтаж: 1 съёмка в месяц, 3 часа</td><td class="comment">Ведём сейчас</td></tr><tr><td class="fmt">Комплексный маркетинг: PR и СМИ, партнёрства, мероприятия и офлайн, презентации, встречи и отчёты</td><td class="comment"><strong>Новое</strong></td></tr></tbody></table></div><div class="tbl-wrap"><div class="cost-total"><span class="cost-total-label">Весь пакет</span><span class="cost-total-value">€6 250<small>в месяц</small></span></div></div><p class="muted">Рекламный бюджет, гонорары блогеров, размещения, платные публикации, производство печатной продукции и мероприятия оплачиваются отдельно.</p>
+    </div>
+  </section>
 
-      <div class="includes">
-        <ul>
-          <li><strong>Ведение Telegram-канала</strong> — контент-план, копирайтинг, дизайн, публикация, модерация, аналитика</li>
-          <li><strong>Ведение Instagram и Facebook</strong> — Reels, карусели, Stories, кросс-постинг, ежемесячная аналитика</li>
-          <li><strong>Таргетолог</strong> — настройка и ведение рекламных кампаний, создание креативов под них: видеокреативы с людьми по прописанному сценарию, анимированные креативы, статичные креативы; настройка пикселя, создание квизов, создание лендингов, разработка статичных и динамичных креативов по ТЗ от таргетолога, постоянное отслеживание показателей, оптимизация и корректировка рекламы</li>
-          <li><strong>Комплексный маркетинг</strong> — инфлюенс-маркетинг (включая посевы в Telegram-каналах), PR полного цикла, работа со СМИ, партнёрский маркетинг и коллаборации, мероприятия, офлайн-активации, презентации и промо-материалы, еженедельная встреча и отчёт</li>
-        </ul>
-      </div>
-
-      <div class="pkg-grid pkg-grid-single">
-        <div class="pkg-card">
-          <h4>Полный пакет</h4>
-          <div class="pkg-price">€6 250<span style="font-size:14px;font-weight:500;color:var(--muted);">/мес</span></div>
-          <p>Бюджеты на рекламу, блогеров, размещения в Telegram-каналах, платные публикации и мероприятия оплачиваются отдельно.</p>
-        </div>
-      </div>
+  <section class="section" id="next">
+    <div class="section-head">
+      <div class="section-num-row"><span class="n">10</span><span class="slash">/</span><span class="eyebrow">План</span></div>
+      <h2 class="section-title">Следующие шаги</h2>
+    </div>
+    <div class="section-body">
+      <ul class="approach-list" style="margin-top:0"><li><span class="approach-num">01</span><span class="t">Обсуждаем предложение и отвечаем на вопросы</span></li><li><span class="approach-num">02</span><span class="t">Согласуем состав пакета и дату старта</span></li><li><span class="approach-num">03</span><span class="t">Готовим маркетинговый календарь и варианты партнёрств и мероприятий</span></li><li><span class="approach-num">04</span><span class="t">Согласуем с вами приоритеты и запускаем</span></li></ul>
     </div>
   </section>
 
   <section class="section" id="traffic">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">07</span><span class="slash">/</span><span class="eyebrow">Дополнительное предложение</span></div>
+      <div class="section-num-row"><span class="n">11</span><span class="slash">/</span><span class="eyebrow">Отдельная услуга</span></div>
       <h2 class="section-title">Трафик на сайт: Google Ads и поиск</h2>
     </div>
     <div class="section-body">
-      <p>Контекстная реклама в Google Ads и продвижение в поиске (SEO / GEO), чтобы приводить на сайт людей, которые уже ищут недвижимость.</p>
-      <p><strong>Это отдельная услуга: она не входит в пакет за €6 250 в месяц.</strong> Состав и условия — в отдельном предложении.</p>
-      <a href="https://nnikollaenko.github.io/klimona-website-traffic/" target="_blank" rel="noopener" class="btn">
-        Узнать подробнее
-        <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
-      </a>
+      <div class="pkg-grid pkg-grid-single" style="max-width:880px"><div class="pkg-card"><h4>Не входит в пакет за €6 250</h4><p>Контекстная реклама в Google Ads и продвижение в поиске (SEO / GEO), чтобы приводить на сайт людей, которые уже ищут недвижимость. Состав и стоимость - в отдельном предложении.</p><a href="https://nnikollaenko.github.io/klimona-website-traffic/" target="_blank" rel="noopener" class="btn">Узнать подробнее<span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></a></div></div>
     </div>
   </section>
 
-  <section class="section" id="s09">
+  <section class="section" id="extra">
     <div class="section-head">
-      <div class="section-num-row"><span class="n">08</span><span class="slash">/</span><span class="eyebrow">Доп. услуга</span></div>
-      <h2 class="section-title">Организация съёмок</h2>
+      <div class="section-num-row"><span class="n">12</span><span class="slash">/</span><span class="eyebrow">Дополнительная услуга</span></div>
+      <h2 class="section-title">Дополнительные съёмки</h2>
     </div>
     <div class="section-body">
-      <p><strong>Банк контента.</strong> Рекомендуем создать банк материалов для Klimona Development — так же, как мы делаем на действующих проектах. Если у заказчика уже есть материалы, используем их. Если материалов нет, предоставляем команду контент-мейкеров, которых подбираем под концепцию конкретной съёмки.</p>
-
-      <div class="includes">
-        <div class="includes-label">Специалисты, которых мы подбираем под задачу</div>
-        <ul>
-          <li>Интерьерные фотографы и видеографы — готовые юниты, целые комплексы</li>
-          <li>Специалисты по аэросъёмке (дрон)</li>
-          <li>Специалисты, которые специализируются на съёмке людей</li>
-          <li>Продюсирование съёмочного процесса</li>
-        </ul>
-      </div>
-
-      <p class="muted">Рекомендуемая частота (по опыту предыдущих проектов): на строящихся объектах — раз в 2–3 месяца, на готовых объектах — раз в 6 месяцев, плюс 4–6 ситуативных роликов в месяц с участием людей — чтобы показать не только эстетику и атмосферу объекта, но и людей.</p>
-
-      <div class="pkg-grid pkg-grid-single">
-        <div class="pkg-card">
-          <h4>Видео- и фотосъёмка для банка контента</h4>
-          <div class="pkg-price">€150<span style="font-size:14px;font-weight:500;color:var(--muted);">/час</span></div>
-          <p>Дополнительная услуга, не входит в пакет. Тип фотографа/видеографа подбирается под концепцию съёмки; ставка одинакова для видео и фото.</p>
-        </div>
-      </div>
+      <p>Если материала нужно больше, чем даёт ежемесячная съёмка, подбираем фотографа, видеографа или пилота дрона под задачу.</p><div class="pkg-grid pkg-grid-single"><div class="pkg-card"><h4>Видео- и фотосъёмка</h4><div class="pkg-price">€150 /час</div><p>Сверх пакета. Ставка одинакова для видео и фото.</p></div></div>
     </div>
   </section>
 
-  <section class="section" id="terms" style="padding-bottom:96px;">
+  <section class="section" id="terms">
     <div class="section-head">
       <div class="section-num-row"><span class="slash">§</span><span class="eyebrow">Условия</span></div>
       <h2 class="section-title">Условия</h2>
     </div>
     <div class="section-body">
-      <p>Это предложение находится в процессе согласования и будет дополнено остальными направлениями — контент-продакшн, съёмки и дополнительные материалы — по мере уточнения объёма и цен.</p>
-      <div class="terms-grid">
-        <div class="terms-block">
-          <h4>Условия оказания услуг</h4>
-          <ul>
-            <li>Все услуги оказываются в рабочие часы, 09:00–18:00.</li>
-            <li>Рабочие дни — с понедельника по пятницу, кроме государственных праздников Республики Кипр.</li>
-          </ul>
-        </div>
-        <div class="terms-block">
-          <h4>Статус предложения</h4>
-          <p>Документ обновляется по мере согласования полного объёма услуг — актуальная версия высылается перед подписанием договора. Предложение актуально до 31 января 2027 года.</p>
-        </div>
-        <div class="terms-block">
-          <h4>Цены</h4>
-          <ul>
-            <li>Цены указаны в евро, если не оговорено иное.</li>
-            <li>Бюджеты на рекламу, блогеров, размещения в Telegram-каналах, платные публикации и мероприятия не входят в стоимость и оплачиваются отдельно.</li>
-            <li>Цены не включают НДС и другие применимые налоги.</li>
-            <li>Налоги могут меняться в соответствии с законодательством Республики Кипр.</li>
-          </ul>
-        </div>
-        <div class="terms-block">
-          <h4>Условия оплаты</h4>
-          <ul>
-            <li>Оплата вносится на 100% в начале работы — вперёд, за весь месяц.</li>
-            <li>Если оплата за следующий месяц не поступила до конца первого рабочего дня месяца, вся работа приостанавливается: подготовленные материалы не выходят в социальные сети, все процессы останавливаются на том этапе, на котором они находятся. Максимум, что можем сделать в этой ситуации — передать заказчику уже готовые материалы.</li>
-            <li>Если ведётся рекламная кампания: при отсутствии оплаты на следующий день после первого рабочего дня месяца все рекламные креативы отключаются.</li>
-          </ul>
-        </div>
-        <div class="terms-block">
-          <h4>Способы оплаты</h4>
-          <ul>
-            <li>Наличными при личной встрече.</li>
-            <li>На личные счета: Revolut, Wise, Payoneer, Bank of Cyprus.</li>
-            <li>На счёт компании (юрлицо) — Revolut или Bank of Cyprus, с добавлением НДС +20%.</li>
-            <li>На криптосчёт.</li>
-          </ul>
-        </div>
-      </div>
+      <div class="terms-grid"><div class="terms-block"><h4>Условия оплаты</h4><ul><li>Предоплата 100% до начала периода.</li><li>Расчётный период - с 26 числа по 25 число следующего месяца.</li></ul></div><div class="terms-block"><h4>Рабочее время</h4><ul><li>09:00-20:00, с понедельника по пятницу.</li><li>Кроме государственных праздников Республики Кипр.</li></ul></div><div class="terms-block"><h4>Цены</h4><ul><li>Цены указаны в евро, если не оговорено иное.</li><li>Цены не включают НДС и другие применимые налоги.</li><li>Налоги могут меняться в соответствии с законодательством Республики Кипр.</li><li>Рекламный бюджет, блогеры, размещения, платные публикации, производство печатной продукции и мероприятия оплачиваются отдельно.</li></ul></div><div class="terms-block"><h4>Способы оплаты</h4><ul><li>Наличными при личной встрече.</li><li>На личные счета: Revolut, Wise, Payoneer, Bank of Cyprus.</li><li>На счёт компании (юрлицо) - Revolut или Bank of Cyprus, с добавлением НДС +20%.</li><li>На криптосчёт.</li></ul></div><div class="terms-block"><h4>Срок действия</h4><ul><li>Предложение действует до 31 января 2027 года.</li></ul></div></div>
     </div>
   </section>
 
-
 </div>
-
 <footer class="page-footer">
   <div class="footer-inner">
     <div class="footer-top">
@@ -553,14 +458,11 @@ table.pricing td.comment{ color:var(--muted); font-size:13.5px; }
         <div class="footer-word">nìkel digital studio</div>
         <p class="footer-tagline">Human expertise. AI-powered execution. One accountable team.</p>
       </div>
-      <a href="https://wa.me/380933624193" target="_blank" class="btn on-dark secondary">
-        Начать сотрудничество
-        <span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span>
-      </a>
+      <a href="https://wa.me/380933624193" target="_blank" rel="noopener" class="btn on-dark secondary">Начать сотрудничество<span class="arrow-badge"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></a>
     </div>
     <div class="footer-bottom">
       <span>Конфиденциально</span>
-      <span>Предложение актуально до 31 января 2027</span>
+      <span>Предложение действует до 31 января 2027</span>
     </div>
   </div>
 </footer>
